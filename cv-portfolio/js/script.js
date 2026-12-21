@@ -14,3 +14,22 @@ topButton.addEventListener("click", function () {
         behavior: "smooth"
     });
 });
+// 3. Contact form validation
+const contactForm = document.getElementById("contactForm");
+
+contactForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    if (name === "" || email === "" || message === "") {
+        alert("Veuillez remplir tous les champs.");
+    } else {
+        alert("Votre formulaire est valide !");
+        contactForm.reset();
+    }
+});
+
