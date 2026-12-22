@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Fourchette Dorée | Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#accueil" class="logo">La Fourchette Dorée</a>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Ouvrir le menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#menu">Notre carte</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#reservation">Réservation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero">
+            <div class="hero-content">
+                <p class="subtitle">BIENVENUE CHEZ NOUS</p>
+                <h1>Le goût du bonheur dans chaque assiette.</h1>
+                <p>Des ingrédients frais, des recettes authentiques
+                   et une expérience inoubliable.</p>
+                <a href="#menu" class="btn">Découvrir notre carte</a>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+            <p class="subtitle">NOS SPÉCIALITÉS</p>
+            <h2>Notre carte</h2>
+            <p class="section-description">
+                Découvrez une sélection de nos plats préférés.
+            </p>
+
+            <div class="food-grid">
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=600"
+                         alt="Plat de pâtes">
+                    <div class="food-info">
+                        <h3>Pâtes crémeuses</h3>
+                        <p>Pâtes fraîches, sauce crémeuse et parmesan.</p>
+                        <span>24 DT</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+                         alt="Hamburger gourmand">
+                    <div class="food-info">
+                        <h3>Royal Burger</h3>
+                        <p>Burger maison, fromage, salade et sauce spéciale.</p>
+                        <span>28 DT</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600"
+                         alt="Pizza italienne">
+                    <div class="food-info">
+                        <h3>Pizza Italienne</h3>
+                        <p>Tomates fraîches, mozzarella et basilic.</p>
+                        <span>26 DT</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600"
+                         alt="Salade fraîche">
+                    <div class="food-info">
+                        <h3>Salade fraîcheur</h3>
+                        <p>Légumes frais, avocat et vinaigrette maison.</p>
+                        <span>18 DT</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600"
+                         alt="Dessert gourmand">
+                    <div class="food-info">
+                        <h3>Douceur chocolatée</h3>
+                        <p>Un dessert fondant pour les amateurs de chocolat.</p>
+                        <span>14 DT</span>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600"
+                         alt="Cookies">
+                    <div class="food-info">
+                        <h3>Cookies maison</h3>
+                        <p>Cookies préparés avec amour et pépites de chocolat.</p>
+                        <span>10 DT</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="apropos" class="about-section">
+            <div class="about-content">
+                <p class="subtitle">NOTRE HISTOIRE</p>
+                <h2>La passion de la bonne cuisine</h2>
+                <p>
+                    La Fourchette Dorée est un restaurant imaginé autour
+                    d'une idée simple : partager de bons moments autour
+                    de plats délicieux. Nous privilégions la fraîcheur,
+                    la qualité et l'accueil chaleureux.
+                </p>
+            </div>
+        </section>
+
+        <section id="reservation" class="reservation-section">
+            <p class="subtitle">UNE TABLE VOUS ATTEND</p>
+            <h2>Réservez votre table</h2>
+            <p class="section-description">
+                Remplissez le formulaire pour réserver votre place.
+            </p>
+
+            <form id="reservationForm">
+                <label for="nom">Nom complet</label>
+                <input type="text" id="nom" name="nom"
+                       placeholder="Votre nom" required>
+
+                <label for="date">Date de réservation</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="personnes">Nombre de personnes</label>
+                <input type="number" id="personnes" name="personnes"
+                       min="1" max="20" required>
+
+                <button type="submit" class="btn">Confirmer la réservation</button>
+
+                <p id="formMessage" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <h3>La Fourchette Dorée</h3>
+        <p>📍 Tunis, Tunisie</p>
+        <p>🕒 Tous les jours : 12h00 – 23h00</p>
+        <p>📞 +216 12 345 678</p>
+        <p class="copyright">© 2026 La Fourchette Dorée. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
