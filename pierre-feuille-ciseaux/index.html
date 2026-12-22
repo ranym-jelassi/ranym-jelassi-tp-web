@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre - Feuille - Ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>✊ Pierre, Feuille, Ciseaux ✌️</h1>
+        <p>Prêt à relever le défi contre l'ordinateur ?</p>
+    </header>
+
+    <main>
+        <section class="game-container">
+
+            <div class="score-board">
+                <div class="score">
+                    <h2>Vous</h2>
+                    <p id="playerScore">0</p>
+                </div>
+
+                <div class="score">
+                    <h2>Ordinateur</h2>
+                    <p id="computerScore">0</p>
+                </div>
+            </div>
+
+            <p class="target">🏆 Première équipe à 5 points gagne !</p>
+
+            <h2 class="section-title">Faites votre choix</h2>
+
+            <div class="choices">
+                <button class="choice" data-choice="pierre" aria-label="Choisir pierre">
+                    ✊
+                    <span>Pierre</span>
+                </button>
+
+                <button class="choice" data-choice="feuille" aria-label="Choisir feuille">
+                    ✋
+                    <span>Feuille</span>
+                </button>
+
+                <button class="choice" data-choice="ciseaux" aria-label="Choisir ciseaux">
+                    ✌️
+                    <span>Ciseaux</span>
+                </button>
+            </div>
+
+            <div class="result-box" aria-live="polite">
+                <p id="playerChoice">Votre choix : -</p>
+                <p id="computerChoice">Choix de l'ordinateur : -</p>
+                <h2 id="result">Choisissez une option pour commencer !</h2>
+            </div>
+
+            <p id="gameMessage" aria-live="polite"></p>
+
+            <button id="resetButton" class="reset-button">
+                ↻ Rejouer / Réinitialiser
+            </button>
+
+        </section>
+
+        <section class="history-section">
+            <h2>Historique des manches</h2>
+
+            <ul id="historyList">
+                <li class="empty-history">Aucune manche jouée pour le moment.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 - Pierre, Feuille, Ciseaux</p>
+        <p>Un jeu de stratégie et de hasard !</p>
+    </footer>
+
+</body>
+</html>
