@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tasks | To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="app-container">
+
+        <header class="app-header">
+            <div class="logo">✓</div>
+            <div>
+                <h1>My Tasks</h1>
+                <p>Organize your day, one task at a time.</p>
+            </div>
+        </header>
+
+        <section class="welcome-section">
+            <h2>Stay productive!</h2>
+            <p>Small steps lead to big achievements.</p>
+        </section>
+
+        <section class="task-section">
+
+            <form id="taskForm" class="task-form">
+                <label for="taskInput">Add a new task</label>
+
+                <div class="input-group">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What do you need to do?"
+                        autocomplete="off"
+                    >
+                    <button type="submit" id="addButton">
+                        + Add Task
+                    </button>
+                </div>
+
+                <p id="errorMessage" class="error-message"></p>
+            </form>
+
+            <div class="task-summary">
+                <div>
+                    <h3>Your Tasks</h3>
+                    <p id="remainingCount">0 tasks remaining</p>
+                </div>
+
+                <div class="progress-circle" id="progressCircle">
+                    <span id="progressText">0%</span>
+                </div>
+            </div>
+
+            <nav class="filter-buttons" aria-label="Task filters">
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="active">
+                    Active
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+                    Completed
+                </button>
+            </nav>
+
+            <ul id="taskList" class="task-list"></ul>
+
+            <div id="emptyMessage" class="empty-message">
+                <div class="empty-icon">✦</div>
+                <h3>No tasks yet!</h3>
+                <p>Add a task above to get started.</p>
+            </div>
+
+            <div class="footer-actions">
+                <span id="totalCount">0 total tasks</span>
+
+                <button id="clearCompleted">
+                    Clear completed
+                </button>
+            </div>
+
+        </section>
+
+        <footer>
+            Made for a more productive day ♡
+        </footer>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
