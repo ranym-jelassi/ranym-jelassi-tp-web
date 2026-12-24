@@ -135,3 +135,15 @@ form button:hover {
     background-color: #f4c95d;
     color: #17233b;
 }
+/* Photo de profil */
+.profile-photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Liens lisibles en mode sombre */
+.dark-mode section a {
+    color: #f4c95d;
+}
