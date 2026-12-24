@@ -63,12 +63,7 @@ footer {
     padding: 20px;
 }
 
-@media (max-width: 600px) {
-    nav a {
-        display: block;
-        margin: 10px;
-    }
-
+/* Mode sombre */
 .dark-mode {
     background-color: #222;
     color: white;
@@ -81,6 +76,13 @@ footer {
 .dark-mode h2 {
     color: #f4c95d;
 }
+
+/* Mobile */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
 
     main {
         padding: 10px;
@@ -117,4 +119,19 @@ form button {
 form button:hover {
     background-color: #40577e;
 }
+/* Boutons */
+#themeButton,
+#topButton {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
 
+#topButton {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background-color: #f4c95d;
+    color: #17233b;
+}
