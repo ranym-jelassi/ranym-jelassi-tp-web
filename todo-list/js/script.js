@@ -14,7 +14,6 @@ const filterButtons = document.querySelectorAll(".filter-btn");
 // 2. Load saved tasks from localStorage
 let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 let currentFilter = "all";
-
 // 3. Save tasks in localStorage
 function saveTasks() {
     localStorage.setItem("tasks", JSON.stringify(tasks));
