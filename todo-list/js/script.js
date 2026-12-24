@@ -31,7 +31,6 @@ function displayTasks() {
         if (currentFilter === "completed") {
             return task.completed;
         }
-
         return true;
     });
 
