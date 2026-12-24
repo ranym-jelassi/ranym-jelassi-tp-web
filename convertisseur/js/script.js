@@ -147,7 +147,7 @@ function convert() {
         );
     }
 
-    const roundedResult = Number(convertedValue.toFixed(6));
+    const roundedResult = Number(convertedValue.toPrecision(10));
 
     result.value = roundedResult;
     resultText.textContent =

@@ -32,7 +32,7 @@
             <div class="conversion-section">
 
                 <div class="unit-box">
-                    <label for="fromUnit">From</label>
+                    <label for="inputValue">From</label>
 
                     <input
                         type="number"
@@ -41,7 +41,7 @@
                         step="any"
                     >
 
-                    <select id="fromUnit"></select>
+                    <select id="fromUnit" aria-label="From unit"></select>
                 </div>
 
                 <button id="swapButton" class="swap-button"
@@ -50,7 +50,7 @@
                 </button>
 
                 <div class="unit-box">
-                    <label for="toUnit">To</label>
+                    <label for="result">To</label>
 
                     <input
                         type="text"
@@ -59,7 +59,7 @@
                         readonly
                     >
 
-                    <select id="toUnit"></select>
+                    <select id="toUnit" aria-label="To unit"></select>
                 </div>
 
             </div>
